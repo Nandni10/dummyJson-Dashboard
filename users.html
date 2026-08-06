@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users | DummyJSON Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">DummyJSON App</div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="users.html" class="active">Users</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="carts.html">Carts</a></li>
+        <li><a href="quotes.html">Quotes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>User Profiles</h2>
+    <div class="controls">
+      <input type="text" id="search-input" placeholder="Search by user name...">
+      <select id="filter-gender">
+        <option value="all">All Genders</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+      <select id="sort-name">
+        <option value="default">Sort by Name</option>
+        <option value="asc">Name (A - Z)</option>
+        <option value="desc">Name (Z - A)</option>
+      </select>
+    </div>
+
+    <div id="loading" class="spinner">Loading users data...</div>
+    <div id="container" class="card-grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DummyJSON Dashboard</p>
+    <p>Made with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="js/users.js"></script>
+</body>
+</html>

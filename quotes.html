@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quotes | DummyJSON Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">DummyJSON App</div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="users.html">Users</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="carts.html">Carts</a></li>
+        <li><a href="quotes.html" class="active">Quotes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Quotes & Thoughts</h2>
+    <div class="controls">
+      <input type="text" id="search-input" placeholder="Search by Author Name...">
+      <select id="sort-author">
+        <option value="default">Sort by Author</option>
+        <option value="asc">Author (A - Z)</option>
+        <option value="desc">Author (Z - A)</option>
+      </select>
+    </div>
+
+    <div id="loading" class="spinner">Loading quotes...</div>
+    <div id="container" class="card-grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DummyJSON Dashboard</p>
+    <p>Made with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="js/quotes.js"></script>
+</body>
+</html>

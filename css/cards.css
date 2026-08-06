@@ -1,0 +1,56 @@
+/* Reusable Data Cards & Grid Layout */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;            /* Gives the image a clean, consistent height */
+  object-fit: contain;       /* Ensures the entire product/user image fits nicely without cropping */
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  background-color: #f9f9f9; /* Subtle light background to fill empty padding around transparent images */
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  font-size: 1.1rem;
+}
+
+.card p {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.card .badge {
+  display: inline-block;
+  background-color: #e8f4fd;
+  color: #2980b9;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: auto;
+  align-self: flex-start;
+}

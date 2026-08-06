@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | DummyJSON Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">DummyJSON App</div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="users.html">Users</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="carts.html">Carts</a></li>
+        <li><a href="quotes.html">Quotes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Product Catalog</h2>
+    <div class="controls">
+      <input type="text" id="search-input" placeholder="Search product title...">
+      <select id="filter-category">
+        <option value="all">All Categories</option>
+        <option value="beauty">Beauty</option>
+        <option value="furniture">Furniture</option>
+        <option value="groceries">Groceries</option>
+        <option value="smartphones">Smartphones</option>
+        <option value="laptops">Laptops</option>
+      </select>
+      <select id="sort-price">
+        <option value="default">Sort by Price</option>
+        <option value="low-high">Price: Low to High</option>
+        <option value="high-low">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div id="loading" class="spinner">Loading catalog...</div>
+    <div id="container" class="card-grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DummyJSON Dashboard</p>
+    <p>Made with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+</body>
+</html>
