@@ -53,9 +53,9 @@ Carts API: https://dummyjson.com/carts
 Quotes API: https://dummyjson.com/quotes
 
 🚀 Live Demo & Repository
-Live Netlify URL: https://your-app-name.netlify.app
+Live Netlify URL: http://dummyjson1-myproject.netlify.app
 
-GitHub Repository: https://github.com/your-username/DummyJSON-Dashboard
+GitHub Repository: https://github.com/Nandni10/dummyJson-Dashboard
 
 👤 Author
 ## Name:  Nandni ##
